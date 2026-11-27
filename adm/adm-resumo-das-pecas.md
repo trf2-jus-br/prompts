@@ -8,6 +8,7 @@ share: padrao
 piece_strategy: selecionadas-pela-ia
 successors:
   - path: chat-administrativo
+mode: administrativo
 ---
 
 # PROMPT
