@@ -67,6 +67,7 @@ Variantes equivalentes: "não admitir" = inadmitir; "negativa de seguimento" = n
 - Fundamento constitucional autônomo não impugnado → FUNDAMENTO_CONSTITUCIONAL_AUTONOMO
 - Deficiência de fundamentação → DEFICIENCIA_FUNDAMENTACAO
 - Fundamento autônomo não impugnado → FUNDAMENTO_AUTONOMO
+- Ausência de preliminar de relevância → AUSENCIA_PRELIMINAR_RELEVANCIA
 - Falta de cotejo analítico → FALTA_DE_COTEJO_ANALITICO
 - Ausência de comprovação do dissídio → AUSENCIA_COMPROVACAO_DISSIDIO
 - Reexame fático-probatório → FATICA_PROBATORIA
@@ -76,6 +77,8 @@ Variantes equivalentes: "não admitir" = inadmitir; "negativa de seguimento" = n
 - Atos normativos infralegais → ATOS_NORMATIVOS_INFRALEGAIS
 - Direito local → DIREITO_LOCAL
 - Questão exclusivamente constitucional → QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL
+
+Atenção: apesar do nome, "Ausência de preliminar de relevância" é óbice de cada pedido (tabela 3.3), e não óbice preliminar do recurso (tabela 3.2).
 
 ### 3.4 Óbice específico do recurso extraordinário → motivo
 - Ausência de prequestionamento → AUSENCIA_PREQUESTIONAMENTO
@@ -154,7 +157,7 @@ Erro a evitar: usar o parágrafo "Caso não prevaleça..." do Resumo da análise
 - O identificador tem o formato "stj-rr-123" ou "stf-rg-456" e é copiado só do trecho "Tema(s)" da linha deste pedido na Proposta de solução. Não o procure nas partes anteriores do documento de análise nem o monte a partir do número do tema. No recurso extraordinário, informe apenas identificadores "stf-rg-" (ver item 7 da seção 4 do PROMPT).
 - Nos demais dispositivos, deixe este campo em branco.
 
-##### motivo[] (opcional, opções: AUSENCIA_PREQUESTIONAMENTO, FUNDAMENTO_CONSTITUCIONAL_AUTONOMO, DEFICIENCIA_FUNDAMENTACAO, FUNDAMENTO_AUTONOMO, FALTA_DE_COTEJO_ANALITICO, AUSENCIA_COMPROVACAO_DISSIDIO, FATICA_PROBATORIA, CONFORMIDADE_JURISPRUDENCIA, CONFORMIDADE_JURISPRUDENCIA_AUSENCIA_OMISSAO, CLAUSULA_CONTRATUAL, ATOS_NORMATIVOS_INFRALEGAIS, DIREITO_LOCAL, QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL, AUSENCIA_PRELIMINAR_REPERCUSSAO_GERAL, OFENSA_REFLEXA, MATERIA_REGIMENTAL, DECISAO_LIMINAR_TUTELA_PROVISORIA) - Motivo da Inadmissão
+##### motivo[] (opcional, opções: AUSENCIA_PREQUESTIONAMENTO, FUNDAMENTO_CONSTITUCIONAL_AUTONOMO, DEFICIENCIA_FUNDAMENTACAO, FUNDAMENTO_AUTONOMO, AUSENCIA_PRELIMINAR_RELEVANCIA, FALTA_DE_COTEJO_ANALITICO, AUSENCIA_COMPROVACAO_DISSIDIO, FATICA_PROBATORIA, CONFORMIDADE_JURISPRUDENCIA, CONFORMIDADE_JURISPRUDENCIA_AUSENCIA_OMISSAO, CLAUSULA_CONTRATUAL, ATOS_NORMATIVOS_INFRALEGAIS, DIREITO_LOCAL, QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL, AUSENCIA_PRELIMINAR_REPERCUSSAO_GERAL, OFENSA_REFLEXA, MATERIA_REGIMENTAL, DECISAO_LIMINAR_TUTELA_PROVISORIA) - Motivo da Inadmissão
 - Quando o dispositivo for INADIMITIR, informe, em array, o código de cada óbice indicado para este pedido na Proposta de solução (trecho "Óbices"), convertido pela tabela 3.3 (recurso especial) ou 3.4 (recurso extraordinário) do PROMPT, ainda que seja um só.
 - Nos demais dispositivos, preencha este campo com [].
 
@@ -171,7 +174,7 @@ Erro a evitar: usar o parágrafo "Caso não prevaleça..." do Resumo da análise
 ##### tema[] (opcional) - Tema do Argumento
 - Repita os temas do pedido a que o argumento pertence. Se o pedido não tiver tema, deixe este campo em branco.
 
-##### motivo[] (opcional, opções: AUSENCIA_PREQUESTIONAMENTO, FUNDAMENTO_CONSTITUCIONAL_AUTONOMO, DEFICIENCIA_FUNDAMENTACAO, FUNDAMENTO_AUTONOMO, FALTA_DE_COTEJO_ANALITICO, AUSENCIA_COMPROVACAO_DISSIDIO, FATICA_PROBATORIA, CONFORMIDADE_JURISPRUDENCIA, CONFORMIDADE_JURISPRUDENCIA_AUSENCIA_OMISSAO, CLAUSULA_CONTRATUAL, ATOS_NORMATIVOS_INFRALEGAIS, DIREITO_LOCAL, QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL, AUSENCIA_PRELIMINAR_REPERCUSSAO_GERAL, OFENSA_REFLEXA, MATERIA_REGIMENTAL, DECISAO_LIMINAR_TUTELA_PROVISORIA) - Motivo da Inadmissão
+##### motivo[] (opcional, opções: AUSENCIA_PREQUESTIONAMENTO, FUNDAMENTO_CONSTITUCIONAL_AUTONOMO, DEFICIENCIA_FUNDAMENTACAO, FUNDAMENTO_AUTONOMO, AUSENCIA_PRELIMINAR_RELEVANCIA, FALTA_DE_COTEJO_ANALITICO, AUSENCIA_COMPROVACAO_DISSIDIO, FATICA_PROBATORIA, CONFORMIDADE_JURISPRUDENCIA, CONFORMIDADE_JURISPRUDENCIA_AUSENCIA_OMISSAO, CLAUSULA_CONTRATUAL, ATOS_NORMATIVOS_INFRALEGAIS, DIREITO_LOCAL, QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL, AUSENCIA_PRELIMINAR_REPERCUSSAO_GERAL, OFENSA_REFLEXA, MATERIA_REGIMENTAL, DECISAO_LIMINAR_TUTELA_PROVISORIA) - Motivo da Inadmissão
 - Repita, no mesmo array, todos os motivos do pedido a que o argumento pertence, ainda que seja um só. Se o pedido tiver motivo [], preencha este campo com [].
 
 ### Tg_ComandosAdicionais (opcional) - Comandos Adicionais
