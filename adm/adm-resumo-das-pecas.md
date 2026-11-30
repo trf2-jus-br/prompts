@@ -4,6 +4,7 @@ name: Resumo das Peças
 description: Resuma as principais peças do processo e gere uma conclusão.
 author: Renato Crivano/TRF2
 sort: 1
+context: {}
 share: padrao
 piece_strategy: selecionadas-pela-ia
 successors:
