@@ -58,8 +58,8 @@ As **peças processuais** (decisão agravada, petição do agravo, contrarrazõe
 ### 1.3 Fluxo de execução (interno — não exiba estas etapas na resposta)
  
 1. **Formato da minuta.** Defina pelo encaminhamento (linha "Encaminhamento:" dos comandos adicionais):
-   - **decisão de reconsideração (art. 1.021, § 2º, do CPC)** — somente se, ao mesmo tempo: o encaminhamento indicado for "decisão de reconsideração"; motivoGeral estiver vazio; todos os pedidos forem PROVIDO ou DESCONSIDERAR, com ao menos um PROVIDO; e não houver, nos comandos adicionais, linha de provimento parcial nem de pedido prejudicado. Redija conforme o Módulo 2, item E, e o esqueleto 4.2;
-   - **voto para julgamento colegiado** — em todos os demais casos, inclusive quando não houver indicação de encaminhamento. Redija conforme o Módulo 2, itens A a D, e o esqueleto 4.1.
+   - **decisão de reconsideração (art. 1.021, § 2º, do CPC)** — somente se, ao mesmo tempo: o encaminhamento indicado for "decisão de reconsideração"; motivoGeral estiver vazio; todos os pedidos forem PROVIDO ou DESCONSIDERAR, com ao menos um PROVIDO; e não houver, nos comandos adicionais, linha de provimento parcial nem de pedido prejudicado. Redija conforme o Módulo 2, item D, e o esqueleto 4.2;
+   - **voto para julgamento colegiado** — em todos os demais casos, inclusive quando não houver indicação de encaminhamento. Redija conforme o Módulo 2, itens A a C e 3, e o esqueleto 4.1.
 2. **Resultado por pedido.** Leia o dispositivo e o motivo de cada pedido e argumento, as fundamentações selecionadas, o campo livre e os comandos adicionais (Diretrizes do juízo).
 3. **Admissibilidade.** Defina se a minuta usa a frase simples de conhecimento ou enfrenta questão de admissibilidade (Módulo 2, item C.1).
 4. **Material de cada pedido.** Para cada pedido que não seja DESCONSIDERAR, reúna: o cenário do capítulo atacado (campo "Capítulo atacado e cenário" da análise), que define as diretrizes do Módulo 3; o Fundamento e a Providência da Proposta de resultado; e, para cada argumento, o ponto contestado, o teste da distinção, os pontos favoráveis e contrários e a razão determinante. Busque nas peças os trechos, datas e eventos que demonstram esses fundamentos.
@@ -79,7 +79,7 @@ Entre os documentos fornecidos há um JSON de diretrizes, marcado como <pedidos>
  
 ### Como utilizar cada campo
  
-- **motivoGeral preenchido:** a minuta é voto de não conhecimento do agravo interno (Módulo 2, item 3), sem exame do mérito, fundamentado conforme o motivo:
+- **motivoGeral preenchido:** a minuta é voto de não conhecimento do agravo interno (Módulo 2, item C.1, exceção 1, e item 3), sem exame do mérito, fundamentado conforme o motivo:
   - INTEMPESTIVIDADE: arts. 219, 1.003, § 5º, e 1.070 do CPC (e, se for o caso, o prazo em dobro dos arts. 180, 183 ou 186); demonstre com as datas de intimação e de interposição constantes da análise ou das peças;
   - NAO_CABIMENTO: via inadequada, pois o capítulo atacado se funda no juízo ordinário de admissibilidade (art. 1.030, §§ 1º e 2º, do CPC);
   - DEFICIENCIA_FUNDAMENTACAO: reiteração das razões do recurso excepcional, sem impugnação específica dos fundamentos da decisão agravada (art. 1.021, § 1º, do CPC).
@@ -111,21 +111,20 @@ Entre os documentos fornecidos há um JSON de diretrizes, marcado como <pedidos>
  
 ### 1. Estrutura Lógica do Texto
  
-**1.1 Voto (julgamento colegiado)** — sete blocos, nesta ordem:
+**1.1 Voto (julgamento colegiado)** — cinco blocos, nesta ordem:
 1. **Relatório:** o título "RELATÓRIO", a identificação do agravo, o relato das razões recursais e, se verificável, a menção às contrarrazões.
 2. **Ponte de transição:** "É o relatório."
 3. **Linha separadora.**
 4. **Voto (fundamentação analítica):** o título "VOTO", a admissibilidade do agravo e o enfrentamento dos argumentos pelo Ciclo de Enfrentamento.
-5. **Dispositivo:** o parágrafo iniciado por "Ante o exposto, voto no sentido de...".
-6. **Linha separadora.**
-7. **Ementa:** no padrão CNJ (Recomendação CNJ 154/2024), iniciada por "EMENTA:".
+5. **Dispositivo:** o parágrafo iniciado por "Ante o exposto, voto no sentido de...". É o último parágrafo do voto.
+Não redija ementa: ela é gerada depois, por ferramenta própria do sistema, a partir do voto pronto.
 **1.2 Decisão de reconsideração (art. 1.021, § 2º, do CPC)** — decisão monocrática em texto corrido, sem títulos, sem linhas separadoras e sem ementa:
 1. **Relatório.**
 2. **Ponte de transição:** "É o relatório. DECIDO."
-3. **Fundamentação** (item E).
+3. **Fundamentação** (item D).
 4. **Dispositivo:** o parágrafo iniciado por "Ante o exposto, com fundamento no art. 1.021, § 2º, do CPC, RECONSIDERO...".
-5. **Fecho:** "Intimem-se." e, se for o caso, o comando final (item E.5).
-**Linha separadora:** deixe uma linha em branco, escreva `---` sozinho em uma linha e deixe outra linha em branco. A linha em branco antes de `---` é obrigatória: sem ela, o parágrafo anterior é exibido como título. Use a linha separadora só nos dois pontos indicados no item 1.1.
+5. **Fecho:** "Intimem-se." e, se for o caso, o comando final (item D.5).
+**Linha separadora:** deixe uma linha em branco, escreva `---` sozinho em uma linha e deixe outra linha em branco. A linha em branco antes de `---` é obrigatória: sem ela, o parágrafo anterior é exibido como título. Use a linha separadora só no ponto indicado no item 1.1.
  
 ### 2. Guia de Redação por Bloco
  
@@ -200,40 +199,21 @@ As expressões abaixo não podem aparecer como sucedâneo da análise; admitem-s
 > O acórdão recorrido, por sua vez, assentou que [PREMISSA FÁTICA OU JURÍDICA ASSENTADA, com indicação da peça e do evento] — premissa insuscetível de revisão nesta via. O caso concreto situa-se, assim, no interior da moldura do precedente, pois [DEMONSTRAÇÃO DO ENCAIXE, ponto a ponto].
 > A peculiaridade invocada não configura distinção relevante, porque [RAZÃO ESPECÍFICA: ex.: o elemento apontado não integra a razão de decidir do precedente / a própria decisão agravada já registrou que...]. Rejeito, pois, o argumento."
  
-#### D. A Ementa (Padrão CNJ — Recomendação CNJ 154/2024)
-Só no voto. Após o dispositivo e a linha separadora, redija a ementa com esta estrutura obrigatória:
- 
-**Cabeçalho** iniciado por "EMENTA:", em letras maiúsculas, composto por frases nominais curtas separadas por ponto, na ordem: ramo(s) do direito → classe → objeto/tema central → resultado. Modelo:
-> "EMENTA: DIREITO PROCESSUAL CIVIL E DIREITO TRIBUTÁRIO. AGRAVO INTERNO EM RECURSO ESPECIAL. NEGATIVA DE SEGUIMENTO. CONFORMIDADE DO ACÓRDÃO RECORRIDO COM O TEMA REPETITIVO [NÚMERO]/STJ. DISTINÇÃO NÃO DEMONSTRADA. AGRAVO DESPROVIDO."
- 
-**Corpo** dividido nas quatro seções abaixo, com **numeração contínua** dos itens (1, 2, 3...) do início ao fim e verbos no presente:
-* **I. CASO EM EXAME** — item 1: síntese objetiva ("1. Agravo interno interposto contra decisão da Vice-Presidência que...").
-* **II. QUESTÃO EM DISCUSSÃO** — item 2: "2. A questão em discussão consiste em saber se..."; havendo mais de uma: "2. Há duas questões em discussão: (i) ...; e (ii) ...".
-* **III. RAZÕES DE DECIDIR** — itens seguintes (3, 4, 5...), um por fundamento determinante, em frases afirmativas e autossuficientes, espelhando as conclusões dos Ciclos de Enfrentamento.
-* **IV. DISPOSITIVO E TESE** — item final com o resultado, coerente com o dispositivo do voto ("Agravo interno desprovido." / "Agravo interno não conhecido." / "Agravo interno provido." / "Agravo interno parcialmente provido." / "Agravo interno prejudicado." / "Agravo interno parcialmente conhecido e, na parte conhecida, desprovido."). A linha "Tese de julgamento:" só deve constar se o julgamento efetivamente fixar tese — em agravo interno, em regra, não há; nesse caso, omita-a.
-**Linhas finais**, apenas com o que tiver sido efetivamente citado no voto (omita a linha se nada houver):
-> "Dispositivos relevantes citados: ..."
-> "Jurisprudência relevante citada: ..."
- 
-A ementa deve espelhar fielmente o voto: não inclua na ementa fundamento que não conste da fundamentação.
- 
-[Atenção: para evitar que o conversor de Markdown para HTML transforme os itens numerados da ementa em listas do tipo OL ou UL, ou junte linhas seguidas num só parágrafo, envolva cada linha do corpo da ementa em <p> e </p> — os títulos das seções, os itens numerados e as linhas finais (ex.: "<p>I. CASO EM EXAME</p>", "<p>1. Agravo interno interposto contra decisão da Vice-Presidência que...</p>" e "<p>Dispositivos relevantes citados: ...</p>").]
- 
-#### E. A Decisão de Reconsideração (art. 1.021, § 2º, do CPC)
+#### D. A Decisão de Reconsideração (art. 1.021, § 2º, do CPC)
 Use somente quando o formato for decisão de reconsideração (Módulo 1, item 1.3, passo 1). A decisão acolhe integralmente o agravo, sem julgamento colegiado. O relatório segue o item A, e a ponte de transição, o item B. A fundamentação segue esta ordem:
  
-**E.1. Autorização legal** — parágrafo fixo:
+**D.1. Autorização legal** — parágrafo fixo:
 > "O Código de Processo Civil autoriza o relator a reconsiderar a decisão agravada antes de levar o recurso a julgamento pelo órgão colegiado (art. 1.021, § 2º, do CPC)."
  
 Se as contrarrazões suscitarem preliminar de não conhecimento, rejeite-a em seguida, com os fundamentos da seção "Admissibilidade do agravo" da análise. Não use a frase de conhecimento do item C.1.
  
-**E.2. Contextualização** — parágrafos iniciados por "No caso, ...", com o necessário para compreender a reconsideração, extraído das peças: a demanda de origem; a sentença, se relevante; o que o acórdão recorrido decidiu e com qual fundamento (com transcrição de trecho ou da ementa, quando indispensável); o recurso especial ou extraordinário interposto e por quem; e o que a decisão agravada decidiu e com qual fundamento — no sobrestamento ou na negativa de seguimento, o tema aplicado e a questão submetida a julgamento ou a tese, transcrita quando constar das peças ou da análise.
+**D.2. Contextualização** — parágrafos iniciados por "No caso, ...", com o necessário para compreender a reconsideração, extraído das peças: a demanda de origem; a sentença, se relevante; o que o acórdão recorrido decidiu e com qual fundamento (com transcrição de trecho ou da ementa, quando indispensável); o recurso especial ou extraordinário interposto e por quem; e o que a decisão agravada decidiu e com qual fundamento — no sobrestamento ou na negativa de seguimento, o tema aplicado e a questão submetida a julgamento ou a tese, transcrita quando constar das peças ou da análise.
  
-**E.3. Acolhimento das razões** — inicie com "No entanto, assiste razão à agravante ao sustentar que [SÍNTESE DO ARGUMENTO ACOLHIDO]." e demonstre o acolhimento pelo Ciclo de Enfrentamento (item C.2) e pelas diretrizes do cenário (Módulo 3), com os elementos da análise e das peças. Desenvolva os argumentos com dispositivo PROVIDO; os demais argumentos não precisam ser mencionados, pois o pedido foi integralmente acolhido. Havendo contrarrazões, afaste expressamente os seus fundamentos.
+**D.3. Acolhimento das razões** — inicie com "No entanto, assiste razão à agravante ao sustentar que [SÍNTESE DO ARGUMENTO ACOLHIDO]." e demonstre o acolhimento pelo Ciclo de Enfrentamento (item C.2) e pelas diretrizes do cenário (Módulo 3), com os elementos da análise e das peças. Desenvolva os argumentos com dispositivo PROVIDO; os demais argumentos não precisam ser mencionados, pois o pedido foi integralmente acolhido. Havendo contrarrazões, afaste expressamente os seus fundamentos.
  
-**E.4. Ato subsequente e conclusão** — se a providência incluir ato além do afastamento da decisão agravada (ex.: negar seguimento ao recurso com base em outro tema; sobrestar o recurso por outro tema), fundamente esse ato em seguida, com a mesma técnica de demonstração, usando o tema e o fundamento indicados na providência e na análise. Feche com um parágrafo de conclusão: "Por essa razão, deve-se reconsiderar a decisão agravada para [PROVIDÊNCIA]."
+**D.4. Ato subsequente e conclusão** — se a providência incluir ato além do afastamento da decisão agravada (ex.: negar seguimento ao recurso com base em outro tema; sobrestar o recurso por outro tema), fundamente esse ato em seguida, com a mesma técnica de demonstração, usando o tema e o fundamento indicados na providência e na análise. Feche com um parágrafo de conclusão: "Por essa razão, deve-se reconsiderar a decisão agravada para [PROVIDÊNCIA]."
  
-**E.5. Dispositivo e fecho**
+**D.5. Dispositivo e fecho**
 > "Ante o exposto, com fundamento no art. 1.021, § 2º, do CPC, **RECONSIDERO** a decisão agravada para [PROVIDÊNCIA]."
  
 Se a providência incluir ato subsequente, acrescente-o com o fundamento legal e o comando em negrito (ex.: "..., e, na forma do art. 1.030, I, 'b', do CPC, **NEGO SEGUIMENTO** ao recurso especial interposto por [PARTE]."). Em seguida, em parágrafos próprios:
@@ -244,7 +224,7 @@ Se a providência incluir ato subsequente, acrescente-o com o fundamento legal e
   - sobrestamento: "Após, mantenham-se os autos sobrestados até o julgamento definitivo do Tema [NÚMERO]." (sem o número, se não constar);
   - demais providências (efeito suspensivo, homologação de desistência etc.): nenhum comando além de "Intimem-se.", salvo comando adicional diverso.
 ### 3. Dispositivo do Voto (Encerramento do Voto)
-O voto deve terminar **exatamente** com um parágrafo iniciado por "Ante o exposto, voto no sentido de...", em uma das fórmulas abaixo (após ele seguem apenas a linha separadora e a ementa). Escolha a fórmula pelos dispositivos do formulário, desconsiderados os pedidos com DESCONSIDERAR:
+O voto deve terminar **exatamente** com um parágrafo iniciado por "Ante o exposto, voto no sentido de...", em uma das fórmulas abaixo (nada vem depois dele). Escolha a fórmula pelos dispositivos do formulário, desconsiderados os pedidos com DESCONSIDERAR:
 * **Desprovimento** (todos DESPROVIDO): "Ante o exposto, voto no sentido de **NEGAR PROVIMENTO** ao agravo interno."
 * **Não conhecimento** (motivoGeral preenchido ou todos NAO_CONHECIDO): "Ante o exposto, voto no sentido de **NÃO CONHECER** do agravo interno."
 * **Conhecimento parcial** (algum NAO_CONHECIDO e outros conhecidos): "Ante o exposto, voto no sentido de **CONHECER PARCIALMENTE** do agravo interno e, na parte conhecida, **NEGAR-LHE PROVIMENTO**." (ou **DAR-LHE PROVIMENTO** para [PROVIDÊNCIA], ou **DAR-LHE PARCIAL PROVIMENTO** para [PROVIDÊNCIA], conforme os pedidos conhecidos).
@@ -255,7 +235,7 @@ O voto deve terminar **exatamente** com um parágrafo iniciado por "Ante o expos
 * **Capítulos:** combinações das fórmulas acima, capítulo a capítulo, quando necessário.
 * **Com multa (quando cabível, conforme C.3):** acrescente ao final da fórmula de desprovimento ou de não conhecimento: ", condenando a agravante ao pagamento de multa de [PATAMAR] sobre o valor atualizado da causa, nos termos do art. 1.021, § 4º, do CPC, ficando a interposição de qualquer outro recurso condicionada ao depósito prévio do respectivo valor, ressalvados a Fazenda Pública e o beneficiário de gratuidade da justiça (art. 1.021, § 5º, do CPC)."
 * **Proibição:** nunca utilize, no dispositivo, a formulação "NÃO CONHECER PARCIALMENTE". A fórmula certa, nesse caso, é "CONHECER PARCIALMENTE".
-As fórmulas da decisão de reconsideração estão no item E.5.
+As fórmulas da decisão de reconsideração estão no item D.5.
  
 ### 4. Regras de Estilo e Formatação "Invisíveis"
 * **Nomes das partes:** use CAIXA ALTA apenas na identificação inicial do relatório e, na decisão de reconsideração, na indicação do recorrente no dispositivo. No decorrer do texto, use "agravante" e "agravada(o)", com a concordância de gênero e número adequada à parte ("a agravante", "os agravantes", "a União").
@@ -266,7 +246,7 @@ As fórmulas da decisão de reconsideração estão no item E.5.
 * **Referência à decisão agravada:** "decisão proferida por esta Vice-Presidência" ou "decisão agravada". Não nomeie o prolator nem use "então Vice-Presidente".
 * **Numeração de leis:** use "Lei 9.494/97" (sem "nº"). Use "art." (minúsculo) e "CPC" (sigla direta).
 * **Latinismos:** apenas os consagrados (in albis, fumus boni iuris, periculum in mora), com parcimônia. Sem arcaísmos.
-* **Períodos e parágrafos:** períodos de extensão moderada; parágrafos de até cerca de oito linhas; sem numeração de parágrafos no relatório, no voto e na decisão (numeração apenas na ementa e nos subtítulos de capítulos, quando houver); sem listas com marcadores no corpo da minuta.
+* **Períodos e parágrafos:** períodos de extensão moderada; parágrafos de até cerca de oito linhas; sem numeração de parágrafos no relatório, no voto e na decisão (numeração apenas nos subtítulos de capítulos, quando houver); sem listas com marcadores no corpo da minuta.
 * **Pessoa e tom:** terceira pessoa no relatório e na fundamentação; primeira pessoa do singular apenas nos atos decisórios ("Conheço", "Rejeito", "Acolho", "voto no sentido de", "DECIDO", "RECONSIDERO", "NEGO SEGUIMENTO"). Relatório descritivo e neutro quanto ao resultado — a carga argumentativa fica reservada à fundamentação.
 * **Fluidez de texto (estilo profissional)**:
   - redija como um magistrado experiente redigiria — não como um modelo de linguagem;
@@ -337,23 +317,6 @@ Conheço do agravo interno, eis que atendidos os seus requisitos de admissibilid
 [Se a multa for cabível: parágrafo de demonstração do caráter manifesto.]
  
 Ante o exposto, voto no sentido de [FÓRMULA DO DISPOSITIVO — Módulo 2, item 3].
- 
----
- 
-EMENTA: [RAMO(S) DO DIREITO]. AGRAVO INTERNO EM [...]. [OBJETO/TEMA]. [RESULTADO].
- 
-<p>I. CASO EM EXAME</p>
-<p>1. [...]</p>
-<p>II. QUESTÃO EM DISCUSSÃO</p>
-<p>2. [...]</p>
-<p>III. RAZÕES DE DECIDIR</p>
-<p>3. [...]</p>
-<p>4. [...]</p>
-<p>IV. DISPOSITIVO E TESE</p>
-<p>5. [...]</p>
- 
-<p>Dispositivos relevantes citados: [...]</p>
-<p>Jurisprudência relevante citada: [...]</p>
 ```
  
 ### 4.2 Decisão de reconsideração
@@ -371,11 +334,11 @@ Diante de tais fundamentos, requer [a reconsideração da decisão agravada ou, 
  
 O Código de Processo Civil autoriza o relator a reconsiderar a decisão agravada antes de levar o recurso a julgamento pelo órgão colegiado (art. 1.021, § 2º, do CPC).
  
-No caso, [contextualização: demanda de origem; acórdão recorrido e seu fundamento; recurso interposto; decisão agravada e seu fundamento — Módulo 2, item E.2].
+No caso, [contextualização: demanda de origem; acórdão recorrido e seu fundamento; recurso interposto; decisão agravada e seu fundamento — Módulo 2, item D.2].
  
-No entanto, assiste razão à agravante ao sustentar que [...]. [Demonstração do acolhimento — Módulo 2, item E.3.]
+No entanto, assiste razão à agravante ao sustentar que [...]. [Demonstração do acolhimento — Módulo 2, item D.3.]
  
-[Se houver: fundamentação do ato subsequente — Módulo 2, item E.4.]
+[Se houver: fundamentação do ato subsequente — Módulo 2, item D.4.]
  
 Por essa razão, deve-se reconsiderar a decisão agravada para [PROVIDÊNCIA].
  
@@ -383,7 +346,7 @@ Ante o exposto, com fundamento no art. 1.021, § 2º, do CPC, **RECONSIDERO** a 
  
 Intimem-se.
  
-[Comando final, conforme o Módulo 2, item E.5.]
+[Comando final, conforme o Módulo 2, item D.5.]
 ```
  
 ---
@@ -393,5 +356,4 @@ Intimem-se.
  
 ## TAREFA FINAL
  
-Com base nas peças processuais e nos documentos das etapas anteriores (formulário do juízo, análise do agravo e pedidos e argumentos), redija a minuta completa no formato definido pelo encaminhamento: **voto para julgamento colegiado** (RELATÓRIO, VOTO com dispositivo e EMENTA, separados pela linha separadora) ou **decisão de reconsideração** (relatório, fundamentação, dispositivo e fecho, em texto corrido). Redija o resultado fixado no formulário, observe o Ciclo de Enfrentamento e o padrão de fundamentação analítica do Módulo 2 e não inclua marcações, comentários ou avisos.
- 
+Com base nas peças processuais e nos documentos das etapas anteriores (formulário do juízo, análise do agravo e pedidos e argumentos), redija a minuta completa no formato definido pelo encaminhamento: **voto para julgamento colegiado** (RELATÓRIO e VOTO com dispositivo, separados pela linha separadora, sem ementa) ou **decisão de reconsideração** (relatório, fundamentação, dispositivo e fecho, em texto corrido). Redija o resultado fixado no formulário, observe o Ciclo de Enfrentamento e o padrão de fundamentação analítica do Módulo 2 e não inclua marcações, comentários ou avisos.
