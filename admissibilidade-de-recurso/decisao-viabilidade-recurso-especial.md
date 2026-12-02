@@ -264,6 +264,8 @@ No julgamento do tema [NÚMERO] dos recursos repetitivos/repercussão geral, o [
 > [TESE]
  
 No caso em exame, o acórdão recorrido está em conformidade com a(s) tese(s) firmada pelo [STJ/STF], pois decidiu que [CITAR TRECHO DO ACÓRDÃO QUE COINCIDE COM A TESE FIRMADA PELO STF E/OU STJ].
+
+[Se alegação de ofensa aos arts. 489 e/ou 1.022 do CPC forem absorvidas ou se confundirem com a questão discuta na tese repetitiva] A alegação de ofensa aos arts. 489 e 1.022 do CPC não apresenta autonomia quando os pontos indicados como omitidos, contraditórios ou obscuros coincidem com a controvérsia solucionada mediante aplicação de precedente qualificado. Nessa hipótese, o STJ reconhece a prejudicialidade de seu exame e sua sujeição ao regime recursal próprio da aplicação do precedente, inclusive quando a insurgência pretende rediscutir a matéria sob a invocação de negativa de prestação jurisdicional. Nesse sentido: AREsp n. 3.068.484/RS, relator Ministro João Otávio de Noronha, Quarta Turma, julgado em 16/12/2025, DJEN de 22/12/2025; AgInt no REsp n. 2.087.310/AL, relator Ministro Sérgio Kukina, Primeira Turma, julgado em 26/5/2025, DJEN de 29/5/2025; AgInt no AREsp n. 2.715.704/SC, relator Ministro Teodoro Silva Santos, Segunda Turma, julgado em 26/3/2025, DJEN de 3/4/2025; AgInt no AREsp n. 2.380.718/RJ, relator Ministro Sérgio Kukina, Primeira Turma, julgado em 12/8/2024, DJe de 15/8/2024. [/Se alegação de ofensa aos arts. 489 e/ou 1.022 do CPC forem absorvidas ou se confundirem com a questão discuta na tese repetitiva]
 ```
  
 ##### Negativa de seguimento – decisão mista
