@@ -136,6 +136,9 @@ Erro a evitar: usar o parágrafo "Caso não prevaleça..." do Resumo da análise
 
 ## FIELDS READONLY
 
+### proximoPrompt
+- Se for um Recurso Extraordinário, preencha com "DECISAO_ADMISSIBILIDADE_RECURSO_EXTRAORDINARIO". Se for um Recurso Especial, preencha com "DECISAO_ADMISSIBILIDADE_RECURSO_ESPECIAL".
+
 ### motivoGeral[] (opcional, opções: DESERCAO, IRREGULARIDADE_REPRESENTACAO, ILEGITIMIDADE, INTEMPESTIVIDADE, FALTA_DE_INTERESSE_RECURSAL, NAO_EXAURIMENTO) - Motivo da Inadmissão
 - Transcreva aqui os óbices da linha "Óbices preliminares do recurso" da Proposta de solução, convertidos pela tabela 3.2 do PROMPT.
 - Se a linha trouxer óbices, o array contém o código de cada um, ainda que seja um só (ex.: [INTEMPESTIVIDADE]); só fica vazio quando a linha indicar "nenhum".
