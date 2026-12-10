@@ -55,6 +55,7 @@ As **peças processuais** (decisão agravada, petição do agravo, contrarrazõe
 - **Resultado alterado pelo assessor:** se o formulário diverge da Proposta de resultado, siga o formulário e aproveite da análise apenas os elementos compatíveis com o resultado do formulário (ex.: os pontos favoráveis ao acolhimento, se o pedido passou a ser provido).
 - **Fatos, datas e eventos:** vale o que consta das peças.
 - **Documento ausente:** se o formulário do juízo não constar dos documentos, use a Proposta de resultado da análise. Se nenhum dos dois constar, responda apenas: "NÃO É POSSÍVEL REDIGIR A MINUTA: ausentes o formulário do juízo e a proposta de resultado da análise."
+
 ### 1.3 Fluxo de execução (interno — não exiba estas etapas na resposta)
  
 1. **Formato da minuta.** Defina pelo encaminhamento (linha "Encaminhamento:" dos comandos adicionais):
@@ -263,6 +264,7 @@ As fórmulas da decisão de reconsideração estão no item D.5.
 ---
 ## MÓDULO 3: BIBLIOTECA DE DIRETRIZES DE REDAÇÃO POR CENÁRIO
 *Identifique o cenário de cada pedido pelo campo "Capítulo atacado e cenário" da análise, sem reclassificá-lo. Havendo capítulos de cenários distintos, aplique a cada capítulo as diretrizes correspondentes. As diretrizes dizem o que o texto deve demonstrar; o resultado continua sendo o do formulário. Os rótulos entre colchetes são internos: não os escreva na minuta. Em todos os cenários, a redação observa o Ciclo de Enfrentamento (Módulo 2, item C.2).*
+Observação: **Alegação de ofensa aos arts. 489 e/ou 1.022 do CPC absorvida por tema de mérito:** esta regra trata do recurso que, além de discutir o mérito, alega que o acórdão foi omisso, contraditório ou obscuro (arts. 489 e/ou 1.022 do CPC). Se o mérito está resolvido por tema cuja tese o acórdão seguiu, o vício alegado sobre esse mesmo ponto não pode alterar o resultado: ainda que fosse sanado, o órgão julgador continuaria obrigado a aplicar a tese. Por isso, a alegação de vício é absorvida pelo tema e recebe o mesmo ato: negar seguimento. Precedentes do STJ: AREsp n. 3.068.484/RS, relator Ministro João Otávio de Noronha, Quarta Turma, julgado em 16/12/2025, DJEN de 22/12/2025; AgInt no REsp n. 2.087.310/AL, relator Ministro Sérgio Kukina, Primeira Turma, julgado em 26/5/2025, DJEN de 29/5/2025; AgInt no AREsp n. 2.715.704/SC, relator Ministro Teodoro Silva Santos, Segunda Turma, julgado em 26/3/2025, DJEN de 3/4/2025; AgInt no AREsp n. 2.380.718/RJ, relator Ministro Sérgio Kukina, Primeira Turma, julgado em 12/8/2024, DJe de 15/8/2024.
  
 #### [NEGATIVA_SEGUIMENTO] Negativa de seguimento com base em tese vinculante (art. 1.030, I, "a" e "b", do CPC)
 * O texto trata da **aderência** entre o que o acórdão recorrido decidiu e a tese aplicada na decisão agravada — não do acerto intrínseco do acórdão. Deixe isso claro quando a agravante rediscutir o mérito da causa ou pretender o reexame de provas.
