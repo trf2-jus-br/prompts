@@ -206,7 +206,9 @@ No presente caso, discute-se [objeto da controvérsia do caso concreto alcançad
 
 A matéria é objeto do tema [NÚMERO DO TEMA] de repercussão geral/recursos repetitivos, em que se discute [citar, ipsis litteris, a descrição da controvérsia referente ao tema identificado], [sedeterminadasuspensaodoprocessoourecursopelotribunalsuperior] tendo o [STF ou STJ] determinado o sobrestamento dos processos com idêntica controvérsia. [/sedeterminadasuspensaodoprocessoourecursopelotribunalsuperior].
 
-A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacional de Inteligência da Justiça Federal enfatizam a importância da suspensão dos processos como instrumento essencial para a racionalidade, economia processual e garantia da duração razoável, no contexto do sistema de precedentes e do julgamento concentrado de questões repetitivas. 
+A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacional de Inteligência da Justiça Federal enfatizam a importância da suspensão dos processos como instrumento essencial para a racionalidade, economia processual e garantia da duração razoável, no contexto do sistema de precedentes e do julgamento concentrado de questões repetitivas.
+
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão. 
 ```
 
 ##### Houve o julgamento do Tema, mas não ocorreu o trânsito em julgado
@@ -225,6 +227,7 @@ A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacio
 
 Ademais, o sobrestamento do recurso em questão decorre também da aplicação da previsão legal contida no artigo 1.030, inciso III, do Código de Processo Civil, o qual estabelece que cabe ao Vice-presidente do Tribunal de origem “sobrestar o recurso que versar sobre controvérsia de caráter repetitivo ainda não decidida pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme se trate de matéria constitucional ou infraconstitucional”, exatamente como se verifica na espécie.
 
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão.
 ```
 
 ##### Houve a identificação de mais de um Tema não definitivamente julgado
@@ -237,6 +240,7 @@ A matéria é objeto do tema [NÚMERO DO TEMA] de repercussão geral/recursos re
 
 Assim, nos termos do art. 1.030, III, do CPC, o Presidente ou Vice-presidente do tribunal recorrido deve sobrestar o recurso que versar sobre controvérsia de caráter repetitivo ainda não decidida pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme se trate de matéria constitucional ou infraconstitucional.
 
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão.
 ```
 
 ### Juízo de Retratação (não pode ser cumulada com sobrestamento, inadmissão, admissão ou negativa de seguimento, pois o juízo de retratação é hipótese de exclusão absoluta de todas as demais hipóteses)
