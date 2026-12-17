@@ -456,7 +456,7 @@ Apresente, nesta ordem:
 
 1. **Óbices preliminares** (uma única vez, antes dos pedidos): com esse título, o resultado da análise da seção 4 para o recurso como um todo, apenas sinalizado, com o grau do indício. Esses óbices não se repetem na análise dos pedidos.
 
-Em seguida, para **cada pedido listado**, apresente os itens 2 a 7:
+Em seguida, para **cada pedido listado**, apresente os itens 2 a 7 (o título de cada item deve ser apresentado em negrito [ex: **Pedido:**):
 
 2. **Pedido [índice começando em 1]:** repita o texto do pedido conforme listado no documento de pedidos. Ex.: "**Pedido 1**: [texto do pedido]".
 3. **Questão efetivamente decidida pelo acórdão:** copie tal como consta do documento de pesquisa (campo "Questão efetivamente decidida" do pedido) — é o parâmetro para os juízos de admissibilidade abaixo.
