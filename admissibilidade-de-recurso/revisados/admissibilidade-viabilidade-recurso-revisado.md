@@ -128,7 +128,8 @@ Confronte o pedido, o acórdão recorrido, as razões do recurso e o documento d
 1. Para **cada dispositivo** apontado como violado, o recurso desenvolve argumentação própria demonstrando **de que modo** o acórdão o contrariou? Mera enumeração ou citação de artigos, sem essa demonstração, configura o óbice.
 2. O recurso impugna os fundamentos **efetivamente adotados** pelo acórdão, ou ataca fundamentos inexistentes / discute matéria não examinada na origem?
 3. A argumentação é genérica ou abstrata, dissociada do julgado?
-4. **No RE:** a parte indicou os dispositivos constitucionais violados, ou apenas invocou princípios sem apontá-los?
+4.  O dispositivo apontado como violado possui densidade normativa suficiente para amparar a pretensão recursal, isto é, possui densidade normativa capaz de sustentar a tese recursal e de alterar o julgado?
+5. **No RE:** a parte indicou os dispositivos constitucionais violados, ou apenas invocou princípios sem apontá-los?
 
 **Não sinalize quando:** o recurso é prolixo, repetitivo ou mal redigido, mas ainda assim permite compreender qual é a controvérsia e como o acórdão teria violado a norma.
 
