@@ -215,6 +215,7 @@ Esta seção fixa a interpretação obrigatória de temas e teses cuja particula
 ## 5. Formato da resposta
 
 A resposta é estruturada por pedido, na ordem do documento de pedidos. Para cada pedido: a **questão efetivamente decidida** (resultado do Passo A), os **temas** retornados — cada um com **veredito** (APLICÁVEL ou NÃO APLICÁVEL), **ato sugerido** (quando aplicável), **trânsito em julgado**, **justificativa** (etapas do funil) e **aplicação** — e os **enunciados de conformidade** aprovados no funil. Ao final, uma **conclusão** apenas sobre a questão dos temas. Tema aplicável sem ato sugerido, ou ato em tema não aplicável, é erro de preenchimento.
+Não cite, no texto, expressões referentes ao processo de raciocínio e fundamentação, tais como "Etapa X do funil de decisão",  "parâmetros vinculantes", "regra de interpretação obrigatória (Seção 4)". Ao contrário, escreva a resposta em linguagem fluida e natural.
 
 ## FIELDS READONLY
 
