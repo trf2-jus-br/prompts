@@ -661,6 +661,21 @@ Registre-se que a alegada violação às {{regraDeProvaInvocada - ex: "regras de
 A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que a alegação de ofensa a regras sobre o ônus da prova não tem o condão de afastar o óbice sumular quando o que se pretende, em última análise, é a revisão das conclusões fáticas do acórdão recorrido. 
 ```
 
+#### *DECISAO_LIMINAR_TUTELA_PROVISORIA*: Decisão sobre liminar ou tutela provisória - Súmula 735/STF, por analogia
+```
+O recurso especial não comporta admissão[separcial] na parte em que impugna {{capituloProvisorio - ex: "a manutenção da tutela de urgência" / "o indeferimento do efeito suspensivo aos embargos à execução"}}[/separcial]. A controvérsia[separcial], nesse ponto,[/separcial] recai sobre {{medidaApreciada - ex: "a tutela de urgência deferida em primeiro grau" / "a liminar requerida no mandado de segurança" / "o pedido de efeito suspensivo à apelação"}}, matéria examinada pelo acórdão recorrido em caráter provisório.
+
+Nos termos do Enunciado n. 735 da Súmula do Supremo Tribunal Federal, "*Não cabe recurso extraordinário contra acórdão que defere medida liminar*". O Superior Tribunal de Justiça estende essa orientação, por analogia, ao recurso especial, sem distinguir o julgado que concede a medida daquele que a indefere, mantém, modifica ou revoga. Proferidos em cognição sumária, tais pronunciamentos são precários, revisáveis a qualquer tempo e sujeitos a confirmação ou substituição no julgamento definitivo da causa, razão pela qual não configuram causa decidida em única ou última instância, como exige o art. 105, III, da Constituição Federal.
+
+[seefeitosuspensivo]O mesmo entendimento alcança a decisão sobre o pedido de efeito suspensivo {{recursoOuMedida - ex: "à apelação (art. 1.012, §§ 3º e 4º, do CPC)" / "ao agravo de instrumento (art. 1.019, I, do CPC)" / "aos embargos à execução (art. 919, § 1º, do CPC)"}}. Ao deferi-lo ou indeferi-lo, o julgador limita-se a aferir, em exame perfunctório, a plausibilidade das alegações e o risco de dano, sem resolver a controvérsia de fundo, que somente será solucionada no julgamento {{julgamentoDefinitivo - ex: "da apelação" / "do agravo de instrumento" / "dos embargos"}}.[/seefeitosuspensivo]
+
+No caso dos autos, {{conclusaoDoAcordao - ex: "o órgão julgador manteve a tutela de urgência que suspendeu a exigibilidade do crédito" / "o órgão julgador negou provimento ao agravo interno e manteve o indeferimento do efeito suspensivo à apelação"}}, por entender que {{fundamentoDoAcordao - resumir com fidelidade o fundamento do acórdão recorrido ou transcrever literalmente o trecho pertinente}}. A matéria ainda pende de apreciação definitiva pelas instâncias ordinárias.
+
+[sealegacaolegal]A parte recorrente sustenta tratar-se de controvérsia exclusivamente jurídica e aponta {{alegacaoDoRecorrente - ex: "ofensa aos arts. 186 e 927 do Código Civil, por não ter dado causa ao dano"}}. É certo que o STJ mitiga esse óbice, em caráter excepcional, quando as razões recursais impugnam especificamente a interpretação conferida pelo acórdão ao dispositivo legal que rege a concessão da medida. Não é o que ocorre na espécie. {{motivoDoAfastamentoDaExcecao - ex: "Os dispositivos indicados regem o mérito da causa, e examiná-los exigiria antecipar o julgamento sobre a responsabilidade da recorrente" / "Embora mencione o art. 300 do CPC, a recorrente não questiona a interpretação dada a esse dispositivo; discute apenas se os requisitos da tutela estavam presentes"}}.[/sealegacaolegal]
+
+Incide, portanto, por analogia, a Súmula n. 735 do Supremo Tribunal Federal, o que impede a admissão do recurso especial[separcial] nesse ponto[/separcial].
+```
+
 #### *CONFORMIDADE_JURISPRUDENCIA*: Conformidade com a Jurisprudência do STJ - Súmula 83/STJ
 
 ##### Se fundamenta apenas na alínea 'a'
