@@ -77,6 +77,7 @@ Variantes equivalentes: "não admitir" = inadmitir; "negativa de seguimento" = n
 - Atos normativos infralegais → ATOS_NORMATIVOS_INFRALEGAIS
 - Direito local → DIREITO_LOCAL
 - Questão exclusivamente constitucional → QUESTAO_EXCLUSIVAMENTE_CONSTITUCIONAL
+- Decisão sobre liminar ou tutela provisória → DECISAO_LIMINAR_TUTELA_PROVISORIA
 
 Atenção: apesar do nome, "Ausência de preliminar de relevância" é óbice de cada pedido (tabela 3.3), e não óbice preliminar do recurso (tabela 3.2).
 
