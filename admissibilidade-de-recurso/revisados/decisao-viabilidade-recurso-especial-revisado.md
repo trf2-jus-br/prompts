@@ -538,6 +538,8 @@ O recurso especial é de fundamentação vinculada. Cabe à parte recorrente ind
 No caso, o acórdão recorrido decidiu {{questaoDecidida - ex: "se a Fazenda Municipal deve ressarcir as despesas antecipadas pela parte executada no curso da execução fiscal"}}. A parte recorrente, porém, aponta como violados os {{dispositivosIndicados - ex: "§§ 1º e 2º do art. 2º da Lei n. 6.830/1980"}}, que {{conteudoNormativoDosDispositivos - ex: "apenas definem o que constitui Dívida Ativa da Fazenda Pública e os encargos que ela abrange"}}.
 
 Esses dispositivos nada dispõem sobre a questão efetivamente decidida. Ainda que se acolhesse a interpretação proposta pela parte recorrente, o comando neles contido não conduziria, por si só, ao resultado pretendido ({{resultadoPretendido - ex: "o afastamento do dever de ressarcimento"}}), razão pela qual não há como reconhecer que o acórdão recorrido os tenha contrariado.
+
+[sedispositivoremeteaoutranorma] Os dispositivos indicados limitam-se a remeter a matéria a {{normaDeDestino - ex: "regulamento a ser editado pelo Poder Executivo"}}, sem estabelecer, eles próprios, a regra aplicável ao caso. A parte recorrente, contudo, não aponta a norma que efetivamente disciplina a questão, o que impede a exata compreensão da controvérsia federal. [/sedispositivoremeteaoutranorma]
 ```
 
 #### *FUNDAMENTO_AUTONOMO*: Fundamento autônomo suficiente não impugnado (Súmula 283/STF)
