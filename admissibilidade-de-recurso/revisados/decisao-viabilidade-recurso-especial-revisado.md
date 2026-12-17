@@ -529,6 +529,17 @@ A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que as
 No caso, a parte recorrente indica como violados os {{dispositivosCitados — ex: "arts. 186 e 927 do Código Civil"}}, limitando-se, contudo, a enunciá-los, sem desenvolver a argumentação específica que demonstre, em relação a cada dispositivo, de que modo o acórdão recorrido teria contrariado ou negado vigência ao seu conteúdo. A mera indicação ou enumeração de dispositivos legais, desacompanhada da exposição analítica da violação atribuída a cada um deles, não satisfaz o ônus de fundamentação que recai sobre a parte recorrente e inviabiliza a exata compreensão da controvérsia.
 ```
 
+##### Dispositivos legais sem densidade normativa suficiente para infirmar a conclusão do julgado
+```
+O recurso especial não comporta admissão em razão da deficiência na sua fundamentação, incidindo, por analogia, o óbice da Súmula n. 284 do Supremo Tribunal Federal, que assim dispõe: "*É inadmissível o recurso extraordinário, quando a deficiência na sua fundamentação não permitir a exata compreensão da controvérsia*."
+
+O recurso especial é de fundamentação vinculada. Cabe à parte recorrente indicar o dispositivo de lei federal que o acórdão teria contrariado, e esse dispositivo deve conter comando normativo capaz de sustentar a tese recursal e de alterar o julgado. A jurisprudência do Superior Tribunal de Justiça considera deficiente a fundamentação quando o dispositivo apontado como violado, ainda que relacionado ao tema, não tem conteúdo normativo suficiente para amparar a pretensão na extensão em que foi deduzida. Nesse sentido, a Corte Superior já decidiu que "**É deficiente o recurso especial quando apresenta arguição, apenas genérica, de ofensa a dispositivos de lei federal que não possuem densidade normativa capaz de infirmar a fundamentação que sustenta o acórdão recorrido, circunstâncias que atraem a aplicação da Súmula n. 284/STF**" (AgInt nos EDcl no REsp n. 2.270.681/SC, relatora Ministra Regina Helena Costa, Primeira Turma, julgado em 27/10/2026, DJEN de 4/11/2026).
+
+No caso, o acórdão recorrido decidiu {{questaoDecidida - ex: "se a Fazenda Municipal deve ressarcir as despesas antecipadas pela parte executada no curso da execução fiscal"}}. A parte recorrente, porém, aponta como violados os {{dispositivosIndicados - ex: "§§ 1º e 2º do art. 2º da Lei n. 6.830/1980"}}, que {{conteudoNormativoDosDispositivos - ex: "apenas definem o que constitui Dívida Ativa da Fazenda Pública e os encargos que ela abrange"}}.
+
+Esses dispositivos nada dispõem sobre a questão efetivamente decidida. Ainda que se acolhesse a interpretação proposta pela parte recorrente, o comando neles contido não conduziria, por si só, ao resultado pretendido ({{resultadoPretendido - ex: "o afastamento do dever de ressarcimento"}}), razão pela qual não há como reconhecer que o acórdão recorrido os tenha contrariado.
+```
+
 #### *FUNDAMENTO_AUTONOMO*: Fundamento autônomo suficiente não impugnado (Súmula 283/STF)
 
 ##### Alegado pela recorrente
