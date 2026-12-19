@@ -32,7 +32,7 @@ Extrair uma lista de eventos fáticos cronológicos a partir do texto fornecido,
 
 ## FIELDS
 
-### Tx_Analise_Preliminat - Análise Preliminat
+### Tx_Analise_Preliminar - Análise Preliminat
 - Breve raciocínio sobre a coerência das datas encontradas (máx 1 frase).
 
 ### Linha_Do_Tempo[] - Linha do Tempo Fática
