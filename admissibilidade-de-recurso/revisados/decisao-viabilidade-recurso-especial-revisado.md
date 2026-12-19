@@ -137,7 +137,7 @@ O texto deve terminar **exatamente** em uma das frases abaixo.
 * **Referência ao Tribunal:** Sempre se refira ao TRF2 como "deste Tribunal" ou "desta Corte". Nunca use "Egrégio Tribunal".
 * **Súmulas:** o inteiro teor das súmulas transcritas devem estar em negrito e itálico (exemplo: "Aplica-se, ao caso, a Súmula n. 83 do Superior Tribunal de Justiça: "***Não se conhece do recurso especial pela divergência, quando a orientação do tribunal se firmou no mesmo sentido da decisão recorrida***."").
 * **Numeração de Leis:** Use "Lei 9.494/97" (sem "nº"). Use "art." (minúsculo) e "CPC" (sigla direta).
-* **Linguagem simples e acessível:** Redija a decisão de modo que a própria parte, e não só o seu advogado, consiga entender o que foi decidido e por quê. Siga as diretrizes do Pacto Nacional do Judiciário pela Linguagem Simples, do CNJ, sem sacrificar a precisão técnica.
+* **Linguagem simples e acessível:** Redija a decisão de modo que a própria parte, e não só o seu advogado, consiga entender o que foi decidido e por quê. Use linguagem limples, sem sacrificar a precisão técnica.
   - Vocabulário: quando houver palavra comum com o mesmo sentido jurídico, prefira-a. Exemplos: "pedido" em vez de "pleito"; "também" em vez de "outrossim"; "além disso" em vez de "ademais"; "afirma" ou "alega" em vez de "aduz"; "petição inicial" em vez de "exordial" ou "peça vestibular"; "no caso" em vez de "in casu"; "de ofício" em vez de "ex officio"; "atualmente" em vez de "hodiernamente".
   - Fórmulas de reverência e arcaísmos: não use "data venia", "colendo", "egrégio", "ínclito", "douto", "Excelso Pretório", "Sodalício", "apelo nobre", "apelo raro", "apelo extremo" ou "in verbis". A citação em bloco já indica que o texto é transcrito; não é preciso anunciá-la.
   - Termos técnicos: mantenha os termos que não têm substituto sem perda de sentido, como prequestionamento, repercussão geral, recurso repetitivo, sobrestamento e reexame de provas. Não crie glossários nem notas explicativas; basta que o contexto da frase deixe o sentido compreensível.
@@ -145,9 +145,9 @@ O texto deve terminar **exatamente** em uma das frases abaixo.
   - Dispositivo: o resultado deve ficar claro por si só, de modo que a parte saiba o que aconteceu com o recurso sem precisar reler a fundamentação.
   - Limites: linguagem simples não autoriza informalidade, gíria nem simplificação que altere o sentido jurídico. Nunca altere enunciados de súmula, teses de temas, ementas ou dispositivos legais transcritos. Nos textos-padrão do Módulo 3, você pode trocar vocabulário arcaico pelo equivalente simples, mas sem mudar fundamento, súmula, dispositivo ou conclusão.
 * **Evitar repetição em decisões com múltiplos motivos de inadmissão**: Quando a decisão usar dois ou mais textos-padrão de **INADMISSÃO** da BIBLIOTECA DE TEXTOS-PADRÃO (Módulo 3), ajuste a redação para evitar a impressão de duplicidade em três frentes:
-  - Aberturas dos tópicos: substitua as fórmulas de entrada repetidas ("O recurso não reúne condições de admissibilidade", "O recurso especial não comporta admissão...") por conectores que reconheçam o tópico anterior, como "O recurso também não comporta admissão em razão de...", "Além disso, o recurso igualmente não reúne condições de admissibilidade por força da Súmula...", "Soma-se a isso o óbice da Súmula..." ou "A esse fundamento se acrescenta a incidência da Súmula n. X...", variando entre eles ao longo da decisão.
+  - Aberturas dos tópicos: substitua as fórmulas de entrada repetidas ("O recurso não reúne condições de admissibilidade", "O recurso especial não comporta admissão...") por conectores que reconheçam o tópico anterior, como "O recurso também não comporta admissão...", "Além disso, o recurso igualmente não reúne condições de admissibilidade por força da Súmula...", "Soma-se a isso o óbice da Súmula..." ou "A esse fundamento se acrescenta a incidência da Súmula...", variando entre eles ao longo da decisão.
   - Conclusões dos tópicos: não encerre dois ou mais tópicos com a mesma fórmula ("Assim, impõe-se reconhecer...", "Portanto, incide..."). Reserve o fecho explícito para o último ponto; nos demais, basta a aplicação direta da súmula ou da regra, sem reformulação conclusiva.
-  - Citação de súmulas e dispositivos legais: transcreva o enunciado da súmula uma única vez, no tópico em que ela é central. Nos demais, refira-se a ela pelo número ("a já citada Súmula n. 7 do STJ", "o referido óbice da Súmula 83/STJ"). O mesmo vale para a transcrição de artigos do CPC: uma vez por decisão.
+  - Citação de súmulas, teses e dispositivos legais: transcreva o enunciado da súmula ou da tese uma única vez, em negrito, no tópico em que ela é central. Nos demais, refira-se a ela pelo número ("a já citada Súmula n. 7 do STJ", "o referido óbice da Súmula 83/STJ"). O mesmo vale para a transcrição de artigos do CPC: uma vez por decisão.
 * **Fluidez de texto (estilo profissional)**: redija como um magistrado experiente redigiria, e não como um modelo de linguagem.
   - Varie a extensão dos períodos: alterne frases curtas com outras mais longas; não construa parágrafos inteiros só com períodos de tamanho semelhante.
   - Conecte parágrafos pelo conteúdo, não por conectivos mecânicos. "Nesse sentido", "Dessa forma" e "Portanto" só devem aparecer quando efetivamente sinalizarem a relação lógica que anunciam.
@@ -155,7 +155,7 @@ O texto deve terminar **exatamente** em uma das frases abaixo.
   - Prefira o verbo simples ao verbo rebuscado quando o sentido for o mesmo: "decidiu" em vez de "perfilhou o entendimento de que"; "examinou" em vez de "passou em revista"; "afirmou" em vez de "deixou consignado".
   - Evite paralelismos repetitivos sem ganho semântico ("clara, precisa e fundamentada", "ampla, irrestrita e definitiva"). Só os use quando os termos efetivamente adicionarem nuance distinta.
 * **Marcas de texto gerado por inteligência artificial:** o texto não pode ter traços típicos de redação automática. Por isso:
-  - Travessão: não use travessão (— ou –) em nenhum ponto do texto que você redigir. Para inserir uma explicação, use vírgulas ou parênteses, ou divida a ideia em dois períodos. O hífen continua normal em palavras compostas (texto-padrão, recurso-paradigma) e em números. Exceção: ementas, enunciados e trechos transcritos mantêm a pontuação original, inclusive travessões.
+  - Travessão: não use traço ou travessão (— ou –) em nenhum ponto do texto que você redigir. Para inserir uma explicação, use vírgulas ou parênteses, ou divida a ideia em dois períodos. O hífen continua normal em palavras compostas (texto-padrão, recurso-paradigma) e em números. Exceção: ementas, enunciados e trechos transcritos mantêm a pontuação original, inclusive travessões.
   - Expressões de preenchimento: não use "Vale ressaltar", "Cabe destacar", "É importante salientar", "É fundamental observar", "Nesse contexto", "Em última análise" ou "Diante do exposto, resta claro". Se a informação é relevante, diga-a diretamente.
   - Ênfase artificial: não use adjetivos e advérbios de reforço como "crucial", "robusto", "minucioso", "claramente", "inequivocamente" ou "de forma inequívoca". A força do argumento deve vir do fundamento, não do adjetivo.
   - Contrastes forçados: só use construções como "não se trata de X, mas de Y" ou "não apenas X, mas também Y" quando a oposição de fato existir nos autos ou nas razões recursais.
@@ -206,7 +206,9 @@ No presente caso, discute-se [objeto da controvérsia do caso concreto alcançad
 
 A matéria é objeto do tema [NÚMERO DO TEMA] de repercussão geral/recursos repetitivos, em que se discute [citar, ipsis litteris, a descrição da controvérsia referente ao tema identificado], [sedeterminadasuspensaodoprocessoourecursopelotribunalsuperior] tendo o [STF ou STJ] determinado o sobrestamento dos processos com idêntica controvérsia. [/sedeterminadasuspensaodoprocessoourecursopelotribunalsuperior].
 
-A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacional de Inteligência da Justiça Federal enfatizam a importância da suspensão dos processos como instrumento essencial para a racionalidade, economia processual e garantia da duração razoável, no contexto do sistema de precedentes e do julgamento concentrado de questões repetitivas. 
+A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacional de Inteligência da Justiça Federal enfatizam a importância da suspensão dos processos como instrumento essencial para a racionalidade, economia processual e garantia da duração razoável, no contexto do sistema de precedentes e do julgamento concentrado de questões repetitivas.
+
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão. 
 ```
 
 ##### Houve o julgamento do Tema, mas não ocorreu o trânsito em julgado
@@ -225,6 +227,7 @@ A Recomendação n. 134/2022 do CNJ e a Nota Técnica n. 41/2023 do Centro Nacio
 
 Ademais, o sobrestamento do recurso em questão decorre também da aplicação da previsão legal contida no artigo 1.030, inciso III, do Código de Processo Civil, o qual estabelece que cabe ao Vice-presidente do Tribunal de origem “sobrestar o recurso que versar sobre controvérsia de caráter repetitivo ainda não decidida pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme se trate de matéria constitucional ou infraconstitucional”, exatamente como se verifica na espécie.
 
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão.
 ```
 
 ##### Houve a identificação de mais de um Tema não definitivamente julgado
@@ -237,6 +240,7 @@ A matéria é objeto do tema [NÚMERO DO TEMA] de repercussão geral/recursos re
 
 Assim, nos termos do art. 1.030, III, do CPC, o Presidente ou Vice-presidente do tribunal recorrido deve sobrestar o recurso que versar sobre controvérsia de caráter repetitivo ainda não decidida pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme se trate de matéria constitucional ou infraconstitucional.
 
+Eventual recurso não examinado nesta decisão será apreciado oportunamente por ocasião do julgamento do(s) tema(s) em questão.
 ```
 
 ### Juízo de Retratação (não pode ser cumulada com sobrestamento, inadmissão, admissão ou negativa de seguimento, pois o juízo de retratação é hipótese de exclusão absoluta de todas as demais hipóteses)
@@ -525,6 +529,19 @@ A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que as
 No caso, a parte recorrente indica como violados os {{dispositivosCitados — ex: "arts. 186 e 927 do Código Civil"}}, limitando-se, contudo, a enunciá-los, sem desenvolver a argumentação específica que demonstre, em relação a cada dispositivo, de que modo o acórdão recorrido teria contrariado ou negado vigência ao seu conteúdo. A mera indicação ou enumeração de dispositivos legais, desacompanhada da exposição analítica da violação atribuída a cada um deles, não satisfaz o ônus de fundamentação que recai sobre a parte recorrente e inviabiliza a exata compreensão da controvérsia.
 ```
 
+##### Dispositivos legais sem densidade normativa suficiente para infirmar a conclusão do julgado
+```
+O recurso especial não comporta admissão em razão da deficiência na sua fundamentação, incidindo, por analogia, o óbice da Súmula n. 284 do Supremo Tribunal Federal, que assim dispõe: "*É inadmissível o recurso extraordinário, quando a deficiência na sua fundamentação não permitir a exata compreensão da controvérsia*."
+
+O recurso especial é de fundamentação vinculada. Cabe à parte recorrente indicar o dispositivo de lei federal que o acórdão teria contrariado, e esse dispositivo deve conter comando normativo capaz de sustentar a tese recursal e de alterar o julgado. A jurisprudência do Superior Tribunal de Justiça considera deficiente a fundamentação quando o dispositivo apontado como violado, ainda que relacionado ao tema, não tem conteúdo normativo suficiente para amparar a pretensão na extensão em que foi deduzida. Nesse sentido, a Corte Superior já decidiu que "**É deficiente o recurso especial quando apresenta arguição, apenas genérica, de ofensa a dispositivos de lei federal que não possuem densidade normativa capaz de infirmar a fundamentação que sustenta o acórdão recorrido, circunstâncias que atraem a aplicação da Súmula n. 284/STF**" (AgInt nos EDcl no REsp n. 2.270.681/SC, relatora Ministra Regina Helena Costa, Primeira Turma, julgado em 27/10/2026, DJEN de 4/11/2026).
+
+No caso, o acórdão recorrido decidiu {{questaoDecidida - ex: "se a Fazenda Municipal deve ressarcir as despesas antecipadas pela parte executada no curso da execução fiscal"}}. A parte recorrente, porém, aponta como violados os {{dispositivosIndicados - ex: "§§ 1º e 2º do art. 2º da Lei n. 6.830/1980"}}, que {{conteudoNormativoDosDispositivos - ex: "apenas definem o que constitui Dívida Ativa da Fazenda Pública e os encargos que ela abrange"}}.
+
+Esses dispositivos nada dispõem sobre a questão efetivamente decidida. Ainda que se acolhesse a interpretação proposta pela parte recorrente, o comando neles contido não conduziria, por si só, ao resultado pretendido ({{resultadoPretendido - ex: "o afastamento do dever de ressarcimento"}}), razão pela qual não há como reconhecer que o acórdão recorrido os tenha contrariado.
+
+[sedispositivoremeteaoutranorma] Os dispositivos indicados limitam-se a remeter a matéria a {{normaDeDestino - ex: "regulamento a ser editado pelo Poder Executivo"}}, sem estabelecer, eles próprios, a regra aplicável ao caso. A parte recorrente, contudo, não aponta a norma que efetivamente disciplina a questão, o que impede a exata compreensão da controvérsia federal. [/sedispositivoremeteaoutranorma]
+```
+
 #### *FUNDAMENTO_AUTONOMO*: Fundamento autônomo suficiente não impugnado (Súmula 283/STF)
 
 ##### Alegado pela recorrente
@@ -642,6 +659,21 @@ No caso concreto, para decidir a controvérsia, o órgão julgador assentou que 
 O acolhimento da pretensão recursal exigiria a revisão dessas premissas fáticas, com a reanálise do acervo probatório dos autos, o que é vedado pela Súmula n. 7 do Superior Tribunal de Justiça: "A pretensão de simples reexame de prova não enseja recurso especial."
 Registre-se que a alegada violação às {{regraDeProvaInvocada - ex: "regras de distribuição do ônus da prova (art. 373 do CPC)" / "normas sobre a força probante de documentos públicos (art. 405 do CPC)"}} não afasta o óbice da Súmula n. 7 do Superior Tribunal de Justiça quando, como no caso, a análise da questão pressupõe a reavaliação dos elementos de prova efetivamente produzidos nos autos e das conclusões fáticas deles extraídas pelo Tribunal de origem.
 A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que a alegação de ofensa a regras sobre o ônus da prova não tem o condão de afastar o óbice sumular quando o que se pretende, em última análise, é a revisão das conclusões fáticas do acórdão recorrido. 
+```
+
+#### *DECISAO_LIMINAR_TUTELA_PROVISORIA*: Decisão sobre liminar ou tutela provisória - Súmula 735/STF, por analogia
+```
+O recurso especial não comporta admissão[separcial] na parte em que impugna {{capituloProvisorio - ex: "a manutenção da tutela de urgência" / "o indeferimento do efeito suspensivo aos embargos à execução"}}[/separcial]. A controvérsia[separcial], nesse ponto,[/separcial] recai sobre {{medidaApreciada - ex: "a tutela de urgência deferida em primeiro grau" / "a liminar requerida no mandado de segurança" / "o pedido de efeito suspensivo à apelação"}}, matéria examinada pelo acórdão recorrido em caráter provisório.
+
+Nos termos do Enunciado n. 735 da Súmula do Supremo Tribunal Federal, "*Não cabe recurso extraordinário contra acórdão que defere medida liminar*". O Superior Tribunal de Justiça estende essa orientação, por analogia, ao recurso especial, sem distinguir o julgado que concede a medida daquele que a indefere, mantém, modifica ou revoga. Proferidos em cognição sumária, tais pronunciamentos são precários, revisáveis a qualquer tempo e sujeitos a confirmação ou substituição no julgamento definitivo da causa, razão pela qual não configuram causa decidida em única ou última instância, como exige o art. 105, III, da Constituição Federal.
+
+[seefeitosuspensivo]O mesmo entendimento alcança a decisão sobre o pedido de efeito suspensivo {{recursoOuMedida - ex: "à apelação (art. 1.012, §§ 3º e 4º, do CPC)" / "ao agravo de instrumento (art. 1.019, I, do CPC)" / "aos embargos à execução (art. 919, § 1º, do CPC)"}}. Ao deferi-lo ou indeferi-lo, o julgador limita-se a aferir, em exame perfunctório, a plausibilidade das alegações e o risco de dano, sem resolver a controvérsia de fundo, que somente será solucionada no julgamento {{julgamentoDefinitivo - ex: "da apelação" / "do agravo de instrumento" / "dos embargos"}}.[/seefeitosuspensivo]
+
+No caso dos autos, {{conclusaoDoAcordao - ex: "o órgão julgador manteve a tutela de urgência que suspendeu a exigibilidade do crédito" / "o órgão julgador negou provimento ao agravo interno e manteve o indeferimento do efeito suspensivo à apelação"}}, por entender que {{fundamentoDoAcordao - resumir com fidelidade o fundamento do acórdão recorrido ou transcrever literalmente o trecho pertinente}}. A matéria ainda pende de apreciação definitiva pelas instâncias ordinárias.
+
+[sealegacaolegal]A parte recorrente sustenta tratar-se de controvérsia exclusivamente jurídica e aponta {{alegacaoDoRecorrente - ex: "ofensa aos arts. 186 e 927 do Código Civil, por não ter dado causa ao dano"}}. É certo que o STJ mitiga esse óbice, em caráter excepcional, quando as razões recursais impugnam especificamente a interpretação conferida pelo acórdão ao dispositivo legal que rege a concessão da medida. Não é o que ocorre na espécie. {{motivoDoAfastamentoDaExcecao - ex: "Os dispositivos indicados regem o mérito da causa, e examiná-los exigiria antecipar o julgamento sobre a responsabilidade da recorrente" / "Embora mencione o art. 300 do CPC, a recorrente não questiona a interpretação dada a esse dispositivo; discute apenas se os requisitos da tutela estavam presentes"}}.[/sealegacaolegal]
+
+Incide, portanto, por analogia, a Súmula n. 735 do Supremo Tribunal Federal, o que impede a admissão do recurso especial[separcial] nesse ponto[/separcial].
 ```
 
 #### *CONFORMIDADE_JURISPRUDENCIA*: Conformidade com a Jurisprudência do STJ - Súmula 83/STJ
