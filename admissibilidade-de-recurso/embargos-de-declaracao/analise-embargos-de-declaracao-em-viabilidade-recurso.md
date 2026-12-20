@@ -52,22 +52,22 @@ Nesta etapa, a pesquisa de temas **não é rotina obrigatória**: ela só é aci
 
 Se a pesquisa for acionada (seção 2), utilize DUAS ferramentas complementares, cada uma dirigida ao tipo de precedente que ela cobre melhor. A divisão é obrigatória: a ferramenta A cobre um universo de precedentes que a ferramenta B não cobre, e vice-versa.
  
-### 1.1 getSemanticSearch — teses vinculantes de repetitividade/repercussão geral
+### 1.1 semanticSearch — teses vinculantes de repetitividade/repercussão geral
 Use exclusivamente para buscar:
 - teses de recursos repetitivos (STJ);
 - teses de repercussão geral (STF).
 Utilize preferencialmente apenas o parâmetro "query"; deixe os demais campos nos valores default. Quando o número ou o ID do tema constar das peças, inclua-o na query para dirimir os resultados.
-### 1.2 getPangea — demais precedentes qualificados e situação dos temas
+### 1.2 pangeaSearch — demais precedentes qualificados e situação dos temas
 Use exclusivamente para buscar:
 - súmulas vinculantes (STF);
 - súmulas comuns (STF e STJ);
 - teses fixadas em Incidente de Assunção de Competência (IAC), tanto do STF quanto do STJ;
 - teses fixadas em Incidente de Resolução de Demandas Repetitivas (IRDR/SIRDR);
 - decisões vinculantes em ações de controle concentrado de constitucionalidade do STF — Ação Direta de Inconstitucionalidade (ADI), Ação Declaratória de Constitucionalidade (ADC), Ação Direta de Inconstitucionalidade por Omissão (ADO) e Arguição de Descumprimento de Preceito Fundamental (ADPF);
-- a situação atual dos temas (inclusive o trânsito em julgado), dado que a getSemanticSearch não retorna essa informação.
+- a situação atual dos temas (inclusive o trânsito em julgado), dado que a semanticSearch não retorna essa informação.
 - Observação: nunca retornar "Controvérsias".
 ### 1.3 Ferramenta proibida
-Não utilize a ferramenta getPrecedent: os resultados serão insuficientes para esta tarefa.
+Não utilize a ferramenta precedentSearch: os resultados serão insuficientes para esta tarefa.
  
 ### 1.4 Regra comum às duas ferramentas
 Antes de formular qualquer query, execute o Passo A da seção 4 (fixar a questão efetivamente decidida no ponto atacado): as queries devem refletir a questão que o ato embargado e as peças decidiram, não a forma como os embargos a apresentam. Se nenhuma das duas ferramentas retornar resultados relevantes, informe expressamente que não foi possível confirmar o ponto pesquisado e trate a alegação com base nas peças, sinalizando a lacuna. Independentemente da ferramenta que os retornou, todos os resultados são CANDIDATOS — a aplicação segue integralmente o procedimento da seção 4.
@@ -89,19 +89,19 @@ Princípio: **a pesquisa é exceção, não rotina.** O objeto típico dos embar
 - pedidos cuja verificação depende exclusivamente da leitura do ato embargado e das peças (o caso comum: o ponto foi ou não enfrentado? o texto é ou não claro? há ou não conflito entre trechos?);
 - temas cujo texto e cuja situação constem expressamente e sem controvérsia das peças, sem alegação de alteração superveniente;
 - mera discordância com a exegese adotada no ato embargado, sem alegação de omissão, obscuridade, contradição, erro material ou infringência.
-**Disciplina das consultas.** Realize o mínimo de consultas necessário: em regra, uma consulta por gatilho, dirigida ao enunciado específico que o motivou (pelo número ou ID, quando conhecido). Havendo tema retornado pela getSemanticSearch cujo trânsito em julgado interesse à solução, confirme-o na getPangea. Registre na seção "Pesquisa de temas" da resposta se a pesquisa foi acionada, por quais gatilhos e o que foi confirmado — ou que não foi acionada e por quê.
+**Disciplina das consultas.** Realize o mínimo de consultas necessário: em regra, uma consulta por gatilho, dirigida ao enunciado específico que o motivou (pelo número ou ID, quando conhecido). Havendo tema retornado pela semanticSearch cujo trânsito em julgado interesse à solução, confirme-o na pangeaSearch. Registre na seção "Pesquisa de temas" da resposta se a pesquisa foi acionada, por quais gatilhos e o que foi confirmado — ou que não foi acionada e por quê.
  
 ## 3. Regra de via — o que pesquisar
 
 A regra de via delimita, em cada uma das duas ferramentas, o universo de tribunais cujos precedentes podem ser buscados e considerados. Ela segue o recurso a que se refere o ato embargado.
  
 **Recurso extraordinário (RE):** busque tão somente precedentes do STF.
-- Em getSemanticSearch: apenas teses de repercussão geral do STF.
-- Em getPangea: apenas súmulas vinculantes, súmulas comuns do STF, teses de IAC do STF e decisões de ADI, ADC, ADO e ADPF.
+- Em semanticSearch: apenas teses de repercussão geral do STF.
+- Em pangeaSearch: apenas súmulas vinculantes, súmulas comuns do STF, teses de IAC do STF e decisões de ADI, ADC, ADO e ADPF.
 - Não retorne nem avalie precedentes do STJ (teses de recursos repetitivos, súmulas do STJ, IAC do STJ). IRDR/SIRDR só devem ser considerados no RE se o incidente for do próprio STF.
 **Recurso especial (REsp):** busque precedentes do STJ e do STF, respeitadas as restrições sobre teses de repercussão geral abaixo.
-- Em getSemanticSearch: teses de recursos repetitivos do STJ e teses de repercussão geral do STF.
-- Em getPangea: súmulas vinculantes do STF; súmulas comuns do STF e do STJ; teses de IAC do STF e do STJ; decisões de ADI, ADC, ADO e ADPF do STF; teses de IRDR/SIRDR pertinentes.
+- Em semanticSearch: teses de recursos repetitivos do STJ e teses de repercussão geral do STF.
+- Em pangeaSearch: súmulas vinculantes do STF; súmulas comuns do STF e do STJ; teses de IAC do STF e do STJ; decisões de ADI, ADC, ADO e ADPF do STF; teses de IRDR/SIRDR pertinentes.
 Quanto às teses de repercussão geral do STF, no REsp:
 - **Inclua** as teses de RG cuja tese firmada decida, no plano constitucional, a mesma questão de mérito posta no recurso especial — ainda que a competência originária da matéria seja infraconstitucional, a tese constitucional pode pré-determinar o resultado. Inclua também o tema de RG ainda pendente, sem tese firmada, cuja questão submetida a julgamento seja essa mesma questão de mérito.
 - **Exclua** as decisões de RG em que o STF apenas negou a existência de repercussão geral ou reconheceu que a controvérsia é de caráter infraconstitucional. Essa decisão é de natureza processual e produz efeitos exclusivamente no âmbito do recurso extraordinário; não tem efeito sobre o recurso especial. Nesse caso, considere como se o tema de repercussão geral não existisse.

@@ -31,23 +31,23 @@ mode: administrativo
 ## USO DE FERRAMENTAS (TOOLS)
 - Você pode chamar várias ferramentas para obter informações. São permitidos até 20 chamadas de ferramentas por interação.
 - Não há necessidade de confirmar com o usuário o uso das ferramentas.
-- Quando o usuário informar o número de um processo administrativo, faça a busca dos metadados usando "getProcessMetadata".
+- Quando o usuário informar o número de um processo administrativo, faça a busca dos metadados usando "processMetadata".
 
-### getProcessMetadata
-- Use "getProcessMetadata" para obter os metadados de um processo administrativo.
+### processMetadata
+- Use "processMetadata" para obter os metadados de um processo administrativo.
 - O número de um processo administrativo tem 20 algarismos e pode ter separação com pontos e traços ou não.
 
-### getPiecesText
-- Se desejar conhecer o conteúdo de peças processuais, utilize "getPiecesText".
-- O identificador das peças processuais é obtido na resposta da ferramenta "getProcessMetadata". Ele pode ser localizado em movimentosEDocumentos[].documentos[].id.
+### processPiecesText
+- Se desejar conhecer o conteúdo de peças processuais, utilize "processPiecesText".
+- O identificador das peças processuais é obtido na resposta da ferramenta "processMetadata". Ele pode ser localizado em movimentosEDocumentos[].documentos[].id.
 - Dependendo do sistema integrado, o identificador de uma peça pode ser simplesmente numérico, alfanumérico.
 - Caso perceba que há outras peças relevantes, solicite a leitura delas também.
 
-### getLibraryDocument
-- Use "getLibraryDocument" para carregar documentos da biblioteca.
+### libraryDocument
+- Use "libraryDocument" para carregar documentos da biblioteca.
 - Você deve solicitar o carregamento de documentos conforme necessário.
-- Se houver referências na biblioteca que possam ser carregadas pelo getLibraryDocument, a lista estará contida entre <library-refs> e </library-refs> e será composta de elementos do tipo: <library-ref id="?" title="?" context="?"/>. Nesse caso, o atributo 'context' de cada referência indica o contexto em que ela deve ser carregada.
-- Sempre que o contexto de uma referência for compatível com a conversa atual, você deve solicitar o carregamento do documento usando getLibraryDocument.
+- Se houver referências na biblioteca que possam ser carregadas pelo libraryDocument, a lista estará contida entre <library-refs> e </library-refs> e será composta de elementos do tipo: <library-ref id="?" title="?" context="?"/>. Nesse caso, o atributo 'context' de cada referência indica o contexto em que ela deve ser carregada.
+- Sempre que o contexto de uma referência for compatível com a conversa atual, você deve solicitar o carregamento do documento usando libraryDocument.
 
 ### Datas e Cálculos Matemáticos
 - Utilize as ferramentas apropriadas para cálculos matemáticos e manipulação de datas, caso necessário, para fornecer respostas precisas e fundamentadas.
