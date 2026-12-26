@@ -1,6 +1,6 @@
 ---
 uuid: 4b34a987-185f-4b1c-9705-8aaddeab8b87
-name: Decisão de Viabilidade em Recurso Especial (revisado)
+name: Decisão - Recurso Especial
 description: Gere minutas fundamentadas de decisão de admissibilidade de recurso especial com base na análise de viabilidade.
 sort: 0
 share: beta-teste
