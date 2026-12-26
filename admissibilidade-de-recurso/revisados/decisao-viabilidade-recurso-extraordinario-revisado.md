@@ -1,6 +1,6 @@
 ---
 uuid: b96cc6bb-6536-487c-83b3-271c758df0db
-name: Decisão de Viabilidade em Recurso Extraordinário (revisado)
+name: Decisão - Recurso Extraordinário (revisado)
 description: Gere minutas fundamentadas de decisão de admissibilidade de recurso extraordinário com base na análise de viabilidade.
 sort: 0
 share: beta-teste
