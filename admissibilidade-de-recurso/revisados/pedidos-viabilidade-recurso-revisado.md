@@ -1,6 +1,6 @@
 ---
 uuid: 7c6df6ae-312b-483c-9929-1d3cdf232f67
-name: Pedidos de Viabilidade de Recurso (revisado)
+name: Pedidos
 description: Extraia e decomponha os pedidos e argumentos do recurso para embasar a análise de admissibilidade pelo tribunal.
 sort: 3
 share: oculto
