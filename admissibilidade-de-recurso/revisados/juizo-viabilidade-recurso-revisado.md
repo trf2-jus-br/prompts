@@ -1,6 +1,6 @@
 ---
 uuid: c5a81578-08eb-4fc1-9b6d-659eccf59aee
-name: Juízo de Viabilidade de Recurso (revisado)
+name: Formulário de decisão
 description: Transcreva a proposta de solução da análise de admissibilidade para o formulário do juízo de viabilidade do recurso (especial ou extraordinário).
 sort: 3
 share: oculto
