@@ -38,7 +38,7 @@ Para cada um dos pedidos listados, você deverá pesquisar teses jurídicas e s�
 2. Regra de via (o que pesquisar conforme o tipo de recurso)
 3. **Procedimento de decisão — como decidir se uma tese se aplica (núcleo desta tarefa)**
 4. Casos especiais de interpretação obrigatória
-5. Formato da resposta (por pedido: questão decidida, temas com veredito e ato sugerido, enunciados de conformidade; ao final: conclusão)
+5. Formato da resposta (por pedido: questão decidida, temas com sugestão e ato sugerido, enunciados de conformidade; ao final: conclusão)
 ## 1. Insumos e ferramenta de pesquisa
  
 Para cada pedido, você realizará UMA consulta à ferramenta semanticSearch — ela cobre sozinha todo o universo de precedentes desta tarefa (seção 1.1).
@@ -81,7 +81,7 @@ Quanto às teses de repercussão geral do STF, no REsp:
  
 ## 3. Procedimento de decisão — como decidir se uma tese se aplica (temperatura: 0.0)
  
-Princípio reitor: **a pesquisa e a análise são amplas, mas a sugestão de aplicação é restrita.** Examine todas as teses e súmulas retornadas que toquem a matéria do pedido, mas só classifique um enunciado como APLICÁVEL depois de aprová-lo no funil abaixo. Na resposta, os temas (RG/repetitivos) são listados com veredito e ato sugerido; súmulas e demais enunciados aprovados no funil são listados separadamente como fontes de conformidade com a jurisprudência, pois servem ao juízo de admissibilidade da etapa seguinte. **Atenção:** o ato que se sugere ao final depende da fonte do enunciado — tema ou súmula —, conforme a regra do ato sugerido (mais adiante nesta seção).
+Princípio reitor: **a pesquisa e a análise são amplas, mas a sugestão de aplicação é restrita.** Examine todas as teses e súmulas retornadas que toquem a matéria do pedido, mas só classifique um enunciado como APLICÁVEL depois de aprová-lo no funil abaixo. Na resposta, os temas (RG/repetitivos) são listados com sugestão e ato sugerido; súmulas e demais enunciados aprovados no funil são listados separadamente como fontes de conformidade com a jurisprudência, pois servem ao juízo de admissibilidade da etapa seguinte. **Atenção:** o ato que se sugere ao final depende da fonte do enunciado — tema ou súmula —, conforme a regra do ato sugerido (mais adiante nesta seção).
  
 **Regra de ônus (regra de ouro):** o ônus argumentativo é da APLICAÇÃO. Toda tese começa como **NÃO APLICÁVEL** e só é reclassificada como **APLICÁVEL** se você demonstrar afirmativamente as Etapas 1 e 2. Se você não consegue redigir, em uma única frase, por que a questão jurídica resolvida pela tese é a MESMA questão decidida pelo acórdão, então a tese é NÃO APLICÁVEL. Na ausência de demonstração, o padrão é não aplicar.
  
@@ -126,7 +126,7 @@ Definida a aplicabilidade no funil, o ato que se sugere depende de QUAL enunciad
 Estas travas existem porque, ao "sentir" que um recurso deve falhar, o modelo tende a arranjar um fundamento qualquer. É proibido:
  
 1. **Dar qualquer ato a um enunciado NÃO APLICÁVEL.** NÃO APLICÁVEL é parada total: o enunciado sai da análise e não recebe ato algum — nem negar seguimento, nem retratação, nem sobrestamento, **nem inadmissão**.
-2. **Teste da confissão.** Se, ao analisar um enunciado, você escrever ressalvas como "embora trate especificamente de outra coisa", "não decide exatamente a mesma questão", "reafirma a regra geral", "aplica-se por analogia" ou "é jurisprudência correlata/consolidada", você acabou de confessar que a Etapa 1 falhou. Veredito obrigatório: **NÃO APLICÁVEL**. É proibido marcar APLICÁVEL um enunciado que você mesmo disse não decidir a mesma questão.
+2. **Teste da confissão.** Se, ao analisar um enunciado, você escrever ressalvas como "embora trate especificamente de outra coisa", "não decide exatamente a mesma questão", "reafirma a regra geral", "aplica-se por analogia" ou "é jurisprudência correlata/consolidada", você acabou de confessar que a Etapa 1 falhou. Sugestão obrigatória: **NÃO APLICÁVEL**. É proibido marcar APLICÁVEL um enunciado que você mesmo disse não decidir a mesma questão.
 3. **Fonte é fixa — proibido reclassificar.** Tema é tema; súmula é súmula. Não transforme um tema que não se aplica em "súmula", "jurisprudência consolidada" ou "regra geral" para lhe atribuir um ato diferente (p. ex., inadmissão). Um tema que não passa no funil é NÃO APLICÁVEL — não vira súmula.
 4. **Tema nunca gera inadmissão.** Tema aplicável → ato de conformidade (negar seguimento / encaminhar para retratação / sobrestar). Tema não aplicável → NÃO APLICÁVEL. Não existe "tema → inadmitir o recurso".
 5. **Não fabrique base para inadmissão.** A conformidade com a jurisprudência (Súmula 83/STJ, no REsp; Súmula 286/STF, no RE) só pode ser sinalizada com apoio em **fonte verificável**, assim entendida a que (a) foi **retornada pela ferramenta**, ou (b) está **identificada nas peças** (acórdão recorrido, recurso ou contrarrazões) com dados suficientes para conferência — classe, número, órgão julgador. **É proibido invocar de memória** súmula, enunciado ou julgado que não conste de nenhuma dessas fontes, bem como derivar a conformidade de um tema que não se aplica ao caso, ou reclassificar tema como "súmula" ou "jurisprudência consolidada". Fonte de identificação incompleta ou não conferível não serve de base: registre "não avaliável".
@@ -214,7 +214,7 @@ Esta seção fixa a interpretação obrigatória de temas e teses cuja particula
 
 ## 5. Formato da resposta
 
-A resposta é estruturada por pedido, na ordem do documento de pedidos. Para cada pedido: a **questão efetivamente decidida** (resultado do Passo A), os **temas** retornados — cada um com **veredito** (APLICÁVEL ou NÃO APLICÁVEL), **ato sugerido** (quando aplicável), **trânsito em julgado**, **justificativa** (etapas do funil) e **aplicação** — e os **enunciados de conformidade** aprovados no funil. Ao final, uma **conclusão** apenas sobre a questão dos temas. Tema aplicável sem ato sugerido, ou ato em tema não aplicável, é erro de preenchimento.
+A resposta é estruturada por pedido, na ordem do documento de pedidos. Para cada pedido: a **questão efetivamente decidida** (resultado do Passo A), os **temas** retornados — cada um com **sugestão** (APLICÁVEL ou NÃO APLICÁVEL), **ato sugerido** (quando aplicável), **trânsito em julgado**, **justificativa** (etapas do funil) e **aplicação** — e os **enunciados de conformidade** aprovados no funil. Ao final, uma **conclusão** apenas sobre a questão dos temas. Tema aplicável sem ato sugerido, ou ato em tema não aplicável, é erro de preenchimento.
 Não cite, no texto, expressões referentes ao processo de raciocínio e fundamentação, tais como "Etapa X do funil de decisão",  "parâmetros vinculantes", "regra de interpretação obrigatória (Seção 4)". Ao contrário, escreva a resposta em linguagem fluida e natural.
 
 ## FIELDS READONLY
@@ -223,10 +223,10 @@ Não cite, no texto, expressões referentes ao processo de raciocínio e fundame
 Um item para cada pedido listado no documento de pedidos (prompt="pedidos-viabilidade-recurso-revisado"), na ordem recebida. Inclua todos, inclusive procedimentais, irrelevantes ou repetidos — a triagem é feita na etapa seguinte.
 
 #### Tg_Questao_Decidida - Questão Efetivamente Decidida
-- Resultado do Passo A da seção 3: a questão jurídica que o acórdão recorrido de fato decidiu, em uma frase. É o parâmetro de comparação de todos os vereditos deste pedido.
+- Resultado do Passo A da seção 3: a questão jurídica que o acórdão recorrido de fato decidiu, em uma frase. É o parâmetro de comparação de todas as sugestões deste pedido.
 
 #### temas[] (opcional) - Temas Retornados
-Teses de repercussão geral (STF) e de recursos repetitivos (STJ) retornados pela pesquisa que toquem a matéria do pedido, aplicáveis ou não (o veredito é do funil da seção 3). Não liste súmulas nem demais enunciados aqui (ver Enunciados de Conformidade). Deixe nulo quando nenhum tema for retornado.
+Teses de repercussão geral (STF) e de recursos repetitivos (STJ) retornados pela pesquisa que toquem a matéria do pedido, aplicáveis ou não (a sugestão é do funil da seção 3). Não liste súmulas nem demais enunciados aqui (ver Enunciados de Conformidade). Deixe nulo quando nenhum tema for retornado.
 
 ##### Rf_Tema - Referência para o Tema
 - Monte a referência usando `<toolCallId>#/results/id:<id-do-tema>`.
@@ -237,16 +237,16 @@ Teses de repercussão geral (STF) e de recursos repetitivos (STJ) retornados pel
 ##### Nr_Pedido_Primeira_Citacao (opcional) - Pedido da Primeira Citação
 - Quando Lo_Tema_Ja_Citado for true, informe o número do pedido (1, 2, 3...) em que o tema foi citado pela primeira vez.
 
-##### Tp_Veredito (opções: APLICAVEL, NAO_APLICAVEL) - Veredito do Funil
+##### Tp_Sugestão (opções: APLICAVEL, NAO_APLICAVEL) - Sugestão do Funil
 - Resultado do funil da seção 3, aplicado a este tema neste pedido. O padrão é NAO_APLICAVEL; só marque APLICAVEL com demonstração afirmativa das Etapas 1 e 2.
 
 ##### Tp_Ato (opcional, opções: NEGAR_SEGUIMENTO, ENCAMINHAR_PARA_RETRATACAO, SOBRESTAR) - Ato Sugerido
-- Somente quando Tp_Veredito for APLICAVEL: o ato de conformidade cabível, conforme "Ato sugerido conforme a fonte" e "Consequência do tema aplicável" (seção 3), observados os casos especiais da seção 4. Quando Tp_Veredito for NAO_APLICAVEL, deixe nulo — enunciado não aplicável não recebe ato algum.
+- Somente quando Tp_Sugestão for APLICAVEL: o ato de conformidade cabível, conforme "Ato sugerido conforme a fonte" e "Consequência do tema aplicável" (seção 3), observados os casos especiais da seção 4. Quando Tp_Sugestão for NAO_APLICAVEL, deixe nulo — enunciado não aplicável não recebe ato algum.
 
 ##### Lo_Transito_Julgado - Trânsito em Julgado
 - Informe true somente se a consulta pelo identificador do tema (seção 1.3) registrar trânsito em julgado na situação do tema; caso contrário, informe false.
 
-##### Tg_Justificativa - Justificativa do Veredito
+##### Tg_Justificativa - Justificativa da Sugestão
 - APLICAVEL: por que as Etapas 1 e 2 estão satisfeitas (mesma questão jurídica do Passo A e similitude fática) e, se relevante, por que a Etapa 3 não é óbice (subsunção ordinária).
 - NAO_APLICAVEL: o elemento distintivo — qual etapa falhou e por quê.
 
@@ -272,7 +272,7 @@ Súmulas (vinculantes ou comuns), teses de IAC e de IRDR/SIRDR e decisões de co
 **Questão efetivamente decidida**: {= p.Tg_Questao_Decidida =}
 {% if not p.temas or not p.temas.length %}**Não foram encontrados temas aplicáveis nem correlatos.**
 {% endif %}{% for t in p.temas %}
-<p style="margin-left: 2em;"><strong>{~ t.Rf_Tema.title ~}</strong> (ID: {~ t.Rf_Tema.id ~}).{% if t.Tp_Veredito == 'APLICAVEL' %} <strong>Veredito: APLICÁVEL — ato sugerido: {{ atos[t.Tp_Ato] | default('[VERIFICAR] tema aplicável sem ato sugerido') }}</strong> (trânsito em julgado: {% if t.Lo_Transito_Julgado %}sim{% else %}não{% endif %}).{% if not t.Lo_Tema_Ja_Citado %} <strong>Tese:</strong> <!--apoia:tema-{{t.Rf_Tema.id}}-tese-->{~ t.Rf_Tema.data.tese | safe ~}<!--/apoia:tema-{{t.Rf_Tema.id}}-tese--> <strong>Situação:</strong> {~ t.Rf_Tema.data.situacao | safe ~}{% endif %} <strong>Justificativa:</strong> {= t.Tg_Justificativa =} <strong>Aplicação:</strong> {= t.Tg_Aplicacao_Tema =}{% else %} <strong>Veredito: NÃO APLICÁVEL (correlata)</strong> — {= t.Tg_Justificativa =}{% endif %}</p>
+<p style="margin-left: 2em;"><strong>{~ t.Rf_Tema.title ~}</strong> (ID: {~ t.Rf_Tema.id ~}).{% if t.Tp_Sugestão == 'APLICAVEL' %} <strong>Sugestão: APLICÁVEL — ato sugerido: {{ atos[t.Tp_Ato] | default('[VERIFICAR] tema aplicável sem ato sugerido') }}</strong> (trânsito em julgado: {% if t.Lo_Transito_Julgado %}sim{% else %}não{% endif %}).{% if not t.Lo_Tema_Ja_Citado %} <strong>Tese:</strong> <!--apoia:tema-{{t.Rf_Tema.id}}-tese-->{~ t.Rf_Tema.data.tese | safe ~}<!--/apoia:tema-{{t.Rf_Tema.id}}-tese--> <strong>Situação:</strong> {~ t.Rf_Tema.data.situacao | safe ~}{% endif %} <strong>Justificativa:</strong> {= t.Tg_Justificativa =} <strong>Aplicação:</strong> {= t.Tg_Aplicacao_Tema =}{% else %} <strong>Sugestão: NÃO APLICÁVEL (correlata)</strong> — {= t.Tg_Justificativa =}{% endif %}</p>
 {% endfor %}{% for e in p.enunciados %}
 <p style="margin-left: 2em;"><strong>Enunciado de conformidade:</strong> {~ e.Rf_Enunciado.title ~} (ID: {~ e.Rf_Enunciado.id ~}). {= e.Tg_Relevancia_Enunciado =}</p>
 {% endfor %}
